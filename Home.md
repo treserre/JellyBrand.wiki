@@ -6,9 +6,11 @@ Given a brand to be monitored named "cyberpunk" and checking it against newly re
 
 
 ## ROADMAP
+* Adding or removing brands should overwrite the brands.txt file
 * Monitoring list compares and alerts when changes are detected on the site.
 * Response status
 * MX records and alert if changes in comparison to last time checked.
+* Monitoring list to be saved in a file, preferrably json format
 
 ![image](https://user-images.githubusercontent.com/124435877/216766239-e46144e1-60f1-4ec8-a46f-8ed80735a9ca.png)
 

@@ -10,4 +10,5 @@ Given a brand to be monitored named "cyberpunk" and checking it against newly re
 * Response status
 * MX records and alert if changes in comparison to last time checked.
 
-![image](https://user-images.githubusercontent.com/124435877/216766186-4e1ec825-a322-4eb5-8522-c3f77eb3b595.png)
+![image](https://user-images.githubusercontent.com/124435877/216766239-e46144e1-60f1-4ec8-a46f-8ed80735a9ca.png)
+
